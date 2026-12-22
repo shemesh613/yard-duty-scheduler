@@ -8,7 +8,7 @@
     "ללא סימון": "מחנכת (1 + מ\"מ) או מורה מקצועי (2 + מ\"מ) — נקבע לפי מערכת השעות"
   },
   "_year": "תשפ\"ז",
-  "_updated": "2026-11-16",
+  "_updated": "2026-12-22",
   "teachers": {
     "חוגים מורה מחשבים": {
       "type": "חוגים",
@@ -188,7 +188,7 @@
     },
     "תת היזמי רות": {
       "type": "תומכת למידה",
-      "noDuty": false,
+      "noDuty": true,
       "daysOff": [
         "יום ו"
       ]
@@ -230,7 +230,7 @@
     },
     "תת מדמון מזל": {
       "type": "תומכת למידה",
-      "noDuty": false,
+      "noDuty": true,
       "daysOff": [
         "יום ו"
       ]
@@ -427,7 +427,7 @@
     "אוזן תמר": {
       "type": "מחנכת",
       "genderArea": "בנים",
-      "noDuty": false,
+      "noDuty": true,
       "daysOff": []
     },
     "אטיאס אסתי (ת)": {
@@ -451,7 +451,8 @@
     "אלקבץ קרן": {
       "type": "מורה מקצועי",
       "noDuty": false,
-      "daysOff": []
+      "daysOff": [],
+      "genderArea": "בנים"
     },
     "אנידגר שפרה": {
       "type": "מורה מקצועי",
@@ -468,7 +469,7 @@
       "type": "הנהלה",
       "noDuty": false,
       "daysOff": [
-        "יום ד"
+        "יום ה"
       ]
     },
     "בן דוד אודל (ת)": {
@@ -486,7 +487,7 @@
     "בקר תהילה": {
       "type": "מחנכת",
       "genderArea": "בנות",
-      "noDuty": false,
+      "noDuty": true,
       "daysOff": []
     },
     "גולדשטיין יונית (ה)": {
@@ -542,12 +543,12 @@
     "ויזמן אורלי (ת)": {
       "type": "מורה משלימה תקשורת",
       "genderArea": "בנים",
-      "noDuty": false,
+      "noDuty": true,
       "daysOff": []
     },
     "זמיר מרים": {
       "type": "מורה מקצועי",
-      "noDuty": false,
+      "noDuty": true,
       "daysOff": []
     },
     "חזן בושמת": {
@@ -646,7 +647,7 @@
     "סופר מיכל": {
       "type": "מחנכת",
       "genderArea": "בנים",
-      "noDuty": false,
+      "noDuty": true,
       "daysOff": []
     },
     "סטרסברג הרב רמי": {
@@ -823,6 +824,41 @@
     "תת- חוגים קרב": {
       "type": "חוגים",
       "noDuty": true,
+      "daysOff": []
+    },
+    "אברהמי שי": {
+      "type": "מורה מקצועי",
+      "genderArea": "בנים",
+      "noDuty": true,
+      "daysOff": []
+    },
+    "בן דיין הודיה": {
+      "type": "מחנכת",
+      "genderArea": "בנות",
+      "noDuty": false,
+      "daysOff": []
+    },
+    "ברבי הודיה": {
+      "type": "מחנכת",
+      "genderArea": "בנים",
+      "noDuty": false,
+      "daysOff": []
+    },
+    "הרוש אסתר": {
+      "type": "מורה מקצועי",
+      "genderArea": "בנים",
+      "noDuty": false,
+      "daysOff": []
+    },
+    "כשר רינת": {
+      "type": "מורה מקצועי",
+      "noDuty": true,
+      "daysOff": []
+    },
+    "לוי רינת": {
+      "type": "מורה מקצועי",
+      "genderArea": "בנות",
+      "noDuty": false,
       "daysOff": []
     }
   },
